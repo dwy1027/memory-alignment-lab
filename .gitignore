@@ -1,4 +1,16 @@
-build/
+# Compiled objects and binaries
 *.o
+*.out
 *.exe
-__pycache__/
+a.out
+demo
+
+# Build directories
+build/
+
+# Editor and OS files
+*~
+*.swp
+.DS_Store
+.vscode/
+.idea/
